@@ -1,0 +1,147 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-top: 30px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 30px;
+  text-align: center;
+}
+
+
+
+form {
+  background: white;
+  width: 400px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+
+input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+button:hover {
+  background: #0056b3;
+}
+
+
+div > h2 {
+  text-align: center;
+}
+
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.product-card {
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+
+.product-card:hover {
+  transform:translateY(-5px);
+}
+
+
+.product-card h3 {
+  color:#222;
+}
+
+
+.product-card p {
+  color:#555;
+  font-size:15px;
+}
+
+
+.product-card button {
+  background:#dc3545;
+}
+
+
+.product-card button:hover {
+  background:#a71d2a;
+}
+
+
+
+@media(max-width:900px){
+
+.product-container{
+  grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+@media(max-width:600px){
+
+.product-container{
+  grid-template-columns:1fr;
+}
+
+form{
+  width:90%;
+}
+
+}
